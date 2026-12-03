@@ -1,0 +1,29 @@
+# dependencias
+node_modules/
+
+# Variables de entorno (NUNCA subir!)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.Logs
+
+npm-debug.log*
+logs/
+
+# Sistema operatvio
+.DS_Store
+Thumbs.debug
+
+#Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Build
+dist/
+build/
+
+# Prisma
+prisma/*.db
